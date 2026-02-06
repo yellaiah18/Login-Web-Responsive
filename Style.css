@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  transition: 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+#menuBtn {
+  display: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.form-section {
+  padding: 20px;
+  text-align: center;
+}
+
+.dark {
+  background: #111;
+  color: white;
+}
+
+@media(max-width: 600px) {
+  nav {
+    display: none;
+    flex-direction: column;
+  }
+  #menuBtn {
+    display: block;
+  }
+}
